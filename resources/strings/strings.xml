@@ -1,0 +1,91 @@
+<strings>
+    <string id="AppName">Scrapy</string>
+    <string scope="settings" id="TimeFormat">Time format</string>
+    <string scope="settings" id="TfWatch">Follow watch</string>
+    <string scope="settings" id="Tf12">12-hour</string>
+    <string scope="settings" id="Tf24">24-hour</string>
+    <string scope="settings" id="LeadingZero">Leading zero on hour</string>
+    <string scope="settings" id="Palette">Palette</string>
+    <string scope="settings" id="PalKraft">Kraft</string>
+    <string scope="settings" id="PalPastel">Pastel</string>
+    <string scope="settings" id="PalMono">Mono</string>
+    <string scope="settings" id="PalNeon">Neon</string>
+    <string scope="settings" id="Shuffle">Shuffle layout</string>
+    <string scope="settings" id="ShLook">When I look at it</string>
+    <string scope="settings" id="ShMinute">Every minute</string>
+    <string scope="settings" id="ShFixed">Never (fixed)</string>
+    <string scope="settings" id="Field1">Field 1</string>
+    <string scope="settings" id="Field2">Field 2</string>
+    <string scope="settings" id="Field3">Field 3</string>
+    <string scope="settings" id="Field4">Field 4</string>
+    <string scope="settings" id="DateFormat">Date format</string>
+    <string scope="settings" id="Df0">19 DEC</string>
+    <string scope="settings" id="Df1">DEC 19</string>
+    <string scope="settings" id="Df2">SAT 19</string>
+    <string scope="settings" id="Df4">SUN 20 DEC</string>
+    <string scope="settings" id="Df3">Hidden</string>
+    <string scope="settings" id="Roughness">Edge roughness</string>
+    <string scope="settings" id="RoSmooth">Smooth</string>
+    <string scope="settings" id="RoNormal">Normal</string>
+    <string scope="settings" id="RoRough">Rough</string>
+    <string scope="settings" id="Fld0">None</string>
+    <string scope="settings" id="Fld1">Steps</string>
+    <string scope="settings" id="Fld2">Heart rate</string>
+    <string scope="settings" id="Fld3">Calories</string>
+    <string scope="settings" id="Fld4">Battery</string>
+    <string scope="settings" id="Fld5">Distance</string>
+    <string scope="settings" id="Fld6">Floors climbed</string>
+    <string scope="settings" id="Fld7">Active minutes</string>
+    <string scope="settings" id="Theme">Theme</string>
+    <string scope="settings" id="Th0">Classic</string>
+    <string scope="settings" id="Th1">Pure AMOLED</string>
+    <string scope="settings" id="Th2">Paper (light)</string>
+    <string scope="settings" id="Th3">Kraft</string>
+    <string scope="settings" id="Th4">Corkboard</string>
+    <string scope="settings" id="Th5">Midnight</string>
+    <string scope="settings" id="PaperStyle">Paper style</string>
+    <string scope="settings" id="Ps0">Mixed</string>
+    <string scope="settings" id="Ps1">Torn only</string>
+    <string scope="settings" id="Ps2">Notebook &amp; grid</string>
+    <string scope="settings" id="Ps3">Patterns</string>
+    <string scope="settings" id="Ps4">Plain solid</string>
+    <string scope="settings" id="DigitFont">Digit font</string>
+    <string scope="settings" id="Dg0">Mixed</string>
+    <string scope="settings" id="Dg1">System bold</string>
+    <string scope="settings" id="Dg2">Serif</string>
+    <string scope="settings" id="Dg3">Condensed</string>
+    <string scope="settings" id="Dg4">Italic</string>
+    <string scope="settings" id="Dg5">Rounded</string>
+    <string scope="settings" id="Tilt">Tile tilt</string>
+    <string scope="settings" id="Ti0">None</string>
+    <string scope="settings" id="Ti1">Gentle</string>
+    <string scope="settings" id="Ti2">Playful</string>
+    <string scope="settings" id="Ti3">Wild</string>
+    <string scope="settings" id="Doodles">Doodles</string>
+    <string scope="settings" id="Do0">Off</string>
+    <string scope="settings" id="Do1">Few</string>
+    <string scope="settings" id="Do2">Normal</string>
+    <string scope="settings" id="Do3">Lots</string>
+    <string scope="settings" id="TapeClips">Tape, clips &amp; pins</string>
+    <string scope="settings" id="DateStyle">Date label style</string>
+    <string scope="settings" id="Ds0">Shuffle</string>
+    <string scope="settings" id="Ds1">Ticket</string>
+    <string scope="settings" id="Ds2">Label maker</string>
+    <string scope="settings" id="Ds3">Torn tape</string>
+    <string scope="settings" id="StatColor">Stat colours</string>
+    <string scope="settings" id="Sc0">Palette colours</string>
+    <string scope="settings" id="Sc1">White / plain</string>
+    <string scope="settings" id="Sc2">Match tile ink</string>
+    <string scope="settings" id="ShowColon">Show colon</string>
+    <string scope="settings" id="TopNote">Sticky note (top)</string>
+    <string scope="settings" id="Fld8">Steps goal %</string>
+    <string scope="settings" id="Fld9">Notifications</string>
+    <string scope="settings" id="Fld10">Body battery</string>
+    <string scope="settings" id="Fld11">Stress</string>
+    <string scope="settings" id="Fld12">Temperature</string>
+    <string scope="settings" id="Fld13">Respiration</string>
+    <string scope="settings" id="Fld14">Altitude</string>
+    <string scope="settings" id="Fld15">Seconds</string>
+    <string scope="settings" id="Fld16">Phone connected</string>
+    <string scope="settings" id="Fld17">Alarms</string>
+</strings>

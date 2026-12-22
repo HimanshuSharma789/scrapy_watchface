@@ -1,0 +1,219 @@
+<settings>
+        <setting propertyKey="@Properties.TimeFormat" title="@Strings.TimeFormat">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.TfWatch</listEntry>
+                <listEntry value="1">@Strings.Tf12</listEntry>
+                <listEntry value="2">@Strings.Tf24</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.LeadingZero" title="@Strings.LeadingZero">
+            <settingConfig type="boolean"/>
+        </setting>
+        <setting propertyKey="@Properties.ShowColon" title="@Strings.ShowColon">
+            <settingConfig type="boolean"/>
+        </setting>
+        <setting propertyKey="@Properties.Theme" title="@Strings.Theme">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Th0</listEntry>
+                <listEntry value="1">@Strings.Th1</listEntry>
+                <listEntry value="2">@Strings.Th2</listEntry>
+                <listEntry value="3">@Strings.Th3</listEntry>
+                <listEntry value="4">@Strings.Th4</listEntry>
+                <listEntry value="5">@Strings.Th5</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Palette" title="@Strings.Palette">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.PalKraft</listEntry>
+                <listEntry value="1">@Strings.PalPastel</listEntry>
+                <listEntry value="2">@Strings.PalMono</listEntry>
+                <listEntry value="3">@Strings.PalNeon</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.PaperStyle" title="@Strings.PaperStyle">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Ps0</listEntry>
+                <listEntry value="1">@Strings.Ps1</listEntry>
+                <listEntry value="2">@Strings.Ps2</listEntry>
+                <listEntry value="3">@Strings.Ps3</listEntry>
+                <listEntry value="4">@Strings.Ps4</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.DigitFont" title="@Strings.DigitFont">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Dg0</listEntry>
+                <listEntry value="1">@Strings.Dg1</listEntry>
+                <listEntry value="2">@Strings.Dg2</listEntry>
+                <listEntry value="3">@Strings.Dg3</listEntry>
+                <listEntry value="4">@Strings.Dg4</listEntry>
+                <listEntry value="5">@Strings.Dg5</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Tilt" title="@Strings.Tilt">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Ti0</listEntry>
+                <listEntry value="1">@Strings.Ti1</listEntry>
+                <listEntry value="2">@Strings.Ti2</listEntry>
+                <listEntry value="3">@Strings.Ti3</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Roughness" title="@Strings.Roughness">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.RoSmooth</listEntry>
+                <listEntry value="1">@Strings.RoNormal</listEntry>
+                <listEntry value="2">@Strings.RoRough</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Shuffle" title="@Strings.Shuffle">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.ShLook</listEntry>
+                <listEntry value="1">@Strings.ShMinute</listEntry>
+                <listEntry value="2">@Strings.ShFixed</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Doodles" title="@Strings.Doodles">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Do0</listEntry>
+                <listEntry value="1">@Strings.Do1</listEntry>
+                <listEntry value="2">@Strings.Do2</listEntry>
+                <listEntry value="3">@Strings.Do3</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.TapeClips" title="@Strings.TapeClips">
+            <settingConfig type="boolean"/>
+        </setting>
+        <setting propertyKey="@Properties.DateStyle" title="@Strings.DateStyle">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Ds0</listEntry>
+                <listEntry value="1">@Strings.Ds1</listEntry>
+                <listEntry value="2">@Strings.Ds2</listEntry>
+                <listEntry value="3">@Strings.Ds3</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Field1" title="@Strings.Field1">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Fld0</listEntry>
+                <listEntry value="1">@Strings.Fld1</listEntry>
+                <listEntry value="2">@Strings.Fld2</listEntry>
+                <listEntry value="3">@Strings.Fld3</listEntry>
+                <listEntry value="4">@Strings.Fld4</listEntry>
+                <listEntry value="5">@Strings.Fld5</listEntry>
+                <listEntry value="6">@Strings.Fld6</listEntry>
+                <listEntry value="7">@Strings.Fld7</listEntry>
+                <listEntry value="8">@Strings.Fld8</listEntry>
+                <listEntry value="9">@Strings.Fld9</listEntry>
+                <listEntry value="10">@Strings.Fld10</listEntry>
+                <listEntry value="11">@Strings.Fld11</listEntry>
+                <listEntry value="12">@Strings.Fld12</listEntry>
+                <listEntry value="13">@Strings.Fld13</listEntry>
+                <listEntry value="14">@Strings.Fld14</listEntry>
+                <listEntry value="15">@Strings.Fld15</listEntry>
+                <listEntry value="16">@Strings.Fld16</listEntry>
+                <listEntry value="17">@Strings.Fld17</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Field2" title="@Strings.Field2">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Fld0</listEntry>
+                <listEntry value="1">@Strings.Fld1</listEntry>
+                <listEntry value="2">@Strings.Fld2</listEntry>
+                <listEntry value="3">@Strings.Fld3</listEntry>
+                <listEntry value="4">@Strings.Fld4</listEntry>
+                <listEntry value="5">@Strings.Fld5</listEntry>
+                <listEntry value="6">@Strings.Fld6</listEntry>
+                <listEntry value="7">@Strings.Fld7</listEntry>
+                <listEntry value="8">@Strings.Fld8</listEntry>
+                <listEntry value="9">@Strings.Fld9</listEntry>
+                <listEntry value="10">@Strings.Fld10</listEntry>
+                <listEntry value="11">@Strings.Fld11</listEntry>
+                <listEntry value="12">@Strings.Fld12</listEntry>
+                <listEntry value="13">@Strings.Fld13</listEntry>
+                <listEntry value="14">@Strings.Fld14</listEntry>
+                <listEntry value="15">@Strings.Fld15</listEntry>
+                <listEntry value="16">@Strings.Fld16</listEntry>
+                <listEntry value="17">@Strings.Fld17</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Field3" title="@Strings.Field3">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Fld0</listEntry>
+                <listEntry value="1">@Strings.Fld1</listEntry>
+                <listEntry value="2">@Strings.Fld2</listEntry>
+                <listEntry value="3">@Strings.Fld3</listEntry>
+                <listEntry value="4">@Strings.Fld4</listEntry>
+                <listEntry value="5">@Strings.Fld5</listEntry>
+                <listEntry value="6">@Strings.Fld6</listEntry>
+                <listEntry value="7">@Strings.Fld7</listEntry>
+                <listEntry value="8">@Strings.Fld8</listEntry>
+                <listEntry value="9">@Strings.Fld9</listEntry>
+                <listEntry value="10">@Strings.Fld10</listEntry>
+                <listEntry value="11">@Strings.Fld11</listEntry>
+                <listEntry value="12">@Strings.Fld12</listEntry>
+                <listEntry value="13">@Strings.Fld13</listEntry>
+                <listEntry value="14">@Strings.Fld14</listEntry>
+                <listEntry value="15">@Strings.Fld15</listEntry>
+                <listEntry value="16">@Strings.Fld16</listEntry>
+                <listEntry value="17">@Strings.Fld17</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Field4" title="@Strings.Field4">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Fld0</listEntry>
+                <listEntry value="1">@Strings.Fld1</listEntry>
+                <listEntry value="2">@Strings.Fld2</listEntry>
+                <listEntry value="3">@Strings.Fld3</listEntry>
+                <listEntry value="4">@Strings.Fld4</listEntry>
+                <listEntry value="5">@Strings.Fld5</listEntry>
+                <listEntry value="6">@Strings.Fld6</listEntry>
+                <listEntry value="7">@Strings.Fld7</listEntry>
+                <listEntry value="8">@Strings.Fld8</listEntry>
+                <listEntry value="9">@Strings.Fld9</listEntry>
+                <listEntry value="10">@Strings.Fld10</listEntry>
+                <listEntry value="11">@Strings.Fld11</listEntry>
+                <listEntry value="12">@Strings.Fld12</listEntry>
+                <listEntry value="13">@Strings.Fld13</listEntry>
+                <listEntry value="14">@Strings.Fld14</listEntry>
+                <listEntry value="15">@Strings.Fld15</listEntry>
+                <listEntry value="16">@Strings.Fld16</listEntry>
+                <listEntry value="17">@Strings.Fld17</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.TopNote" title="@Strings.TopNote">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Fld0</listEntry>
+                <listEntry value="1">@Strings.Fld1</listEntry>
+                <listEntry value="2">@Strings.Fld2</listEntry>
+                <listEntry value="3">@Strings.Fld3</listEntry>
+                <listEntry value="4">@Strings.Fld4</listEntry>
+                <listEntry value="5">@Strings.Fld5</listEntry>
+                <listEntry value="6">@Strings.Fld6</listEntry>
+                <listEntry value="7">@Strings.Fld7</listEntry>
+                <listEntry value="8">@Strings.Fld8</listEntry>
+                <listEntry value="9">@Strings.Fld9</listEntry>
+                <listEntry value="10">@Strings.Fld10</listEntry>
+                <listEntry value="11">@Strings.Fld11</listEntry>
+                <listEntry value="12">@Strings.Fld12</listEntry>
+                <listEntry value="13">@Strings.Fld13</listEntry>
+                <listEntry value="14">@Strings.Fld14</listEntry>
+                <listEntry value="15">@Strings.Fld15</listEntry>
+                <listEntry value="16">@Strings.Fld16</listEntry>
+                <listEntry value="17">@Strings.Fld17</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.StatColor" title="@Strings.StatColor">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Sc0</listEntry>
+                <listEntry value="1">@Strings.Sc1</listEntry>
+                <listEntry value="2">@Strings.Sc2</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.DateFormat" title="@Strings.DateFormat">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Df0</listEntry>
+                <listEntry value="1">@Strings.Df1</listEntry>
+                <listEntry value="2">@Strings.Df2</listEntry>
+                <listEntry value="4">@Strings.Df4</listEntry>
+                <listEntry value="3">@Strings.Df3</listEntry>
+            </settingConfig>
+        </setting>
+</settings>
