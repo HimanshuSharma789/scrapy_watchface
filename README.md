@@ -78,3 +78,7 @@ Ideas, bug reports and pull requests are welcome: new doodles, paper styles, the
 
 - Digit fonts are generated from [Pridi](https://fonts.google.com/specimen/Pridi) (SIL Open Font License 1.1), and [Roboto](https://fonts.google.com/specimen/Roboto), [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed) and [Kosugi](https://fonts.google.com/specimen/Kosugi) (Apache License 2.0). See [tools/fonts/README.md](tools/fonts/README.md).
 - Built with a lot of help from [Claude](https://claude.com/claude-code).
+
+## License
+
+[MIT](LICENSE). The bundled fonts keep their own licenses (SIL OFL 1.1 and Apache 2.0, see [tools/fonts/README.md](tools/fonts/README.md)).
