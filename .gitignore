@@ -1,0 +1,9 @@
+# build output
+bin/
+dist/
+*.prg
+*.iq
+# reference photos of someone else's watch face: never publish
+refs/
+# macOS
+.DS_Store

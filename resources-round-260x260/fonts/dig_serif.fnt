@@ -1,0 +1,14 @@
+info face="resources-round-260x260/fonts/dig_serif" size=70 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=0,0
+common lineHeight=53 base=53 scaleW=384 scaleH=53 pages=1 packed=0
+page id=0 file="dig_serif.png"
+chars count=10
+char id=48 x=0 y=0 width=44 height=53 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=49 x=44 y=0 width=29 height=53 xoffset=0 yoffset=0 xadvance=29 page=0 chnl=15
+char id=50 x=73 y=0 width=36 height=53 xoffset=0 yoffset=0 xadvance=36 page=0 chnl=15
+char id=51 x=109 y=0 width=38 height=53 xoffset=0 yoffset=0 xadvance=38 page=0 chnl=15
+char id=52 x=147 y=0 width=41 height=53 xoffset=0 yoffset=0 xadvance=41 page=0 chnl=15
+char id=53 x=188 y=0 width=38 height=53 xoffset=0 yoffset=0 xadvance=38 page=0 chnl=15
+char id=54 x=226 y=0 width=40 height=53 xoffset=0 yoffset=0 xadvance=40 page=0 chnl=15
+char id=55 x=266 y=0 width=38 height=53 xoffset=0 yoffset=0 xadvance=38 page=0 chnl=15
+char id=56 x=304 y=0 width=40 height=53 xoffset=0 yoffset=0 xadvance=40 page=0 chnl=15
+char id=57 x=344 y=0 width=40 height=53 xoffset=0 yoffset=0 xadvance=40 page=0 chnl=15
